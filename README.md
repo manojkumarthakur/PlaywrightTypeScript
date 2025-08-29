@@ -1,4 +1,15 @@
-Playwright
+# Playwright using TypeScript
+
+How to run
+git clone git@github.com:manojkumarthakur/PlaywrightTypeScript.git
+
+Change to parent folder
+npm install
+
+Run tests
+npx playwright test
+npx playwright test example
+
 
 Install
 npm init playwright@latest
@@ -39,6 +50,7 @@ run the script part of package.json
 npm run script-name
 
 npx playwright show-report
+
 
 TODO:
 
